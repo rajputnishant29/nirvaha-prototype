@@ -2,6 +2,14 @@
 
 > Minimal end‑to‑end prototype to demo real‑time driver state monitoring (drowsy/stressed/distracted) with edge inference, a simple API, and a lightweight dashboard.
 
+## 📸 Prototype Screenshots
+
+![Dashboard](./images/nirvaha1.bmp)
+![critical alert](./images/nirvaha2.bmp)
+![stress level](./images/nirvaha3.bmp)
+![navigation](./images/nirvaha4.bmp)
+
+
 ## What this is
 - **Edge CV loop**: Webcam/cabin cam → face/eye landmarks → simple blink/yawn/focus metrics.
 - **Driver state engine**: Heuristics combine metrics into `ATTENTIVE`, `DROWSY`, or `DISTRACTED`.
@@ -65,3 +73,5 @@ Prototype only. Do not use while driving. Evaluate in a lab/simulated environmen
 
 ## License
 MIT
+
+
